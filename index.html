@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rodrigo Ramires — Java Back End Dev</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Cursor customizado -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>RR<span class="logo-bracket">/&gt;</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="nav-link active">início</a></li>
+                <li><a href="#sobre" class="nav-link">sobre</a></li>
+                <li><a href="#habilidades" class="nav-link">skills</a></li>
+                <li><a href="#projetos" class="nav-link">projetos</a></li>
+                <li><a href="#contato" class="nav-link">contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-glow glow-1"></div>
+            <div class="hero-glow glow-2"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Disponível para oportunidades
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Olá, sou</span>
+                <span class="title-name">Rodrigo<br>Ramires</span>
+            </h1>
+            <div class="hero-role">
+                <span class="role-prefix">~/dev $</span>
+                <span class="role-text" id="roleText"></span>
+                <span class="cursor-blink">|</span>
+            </div>
+            <p class="hero-description">
+                Desenvolvedor Back End apaixonado por criar APIs robustas,
+                sistemas escaláveis e código limpo com Java & Spring Boot.
+            </p>
+            <div class="hero-actions">
+                <a href="#projetos" class="btn btn-primary">
+                    Ver Projetos
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="https://github.com/ramiresrodrigodev" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                    GitHub
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">Java</span>
+                    <span class="stat-label">Back End</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">Spring</span>
+                    <span class="stat-label">Boot</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">REST</span>
+                    <span class="stat-label">APIs</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <div class="sobre-content">
+                <div class="sobre-text reveal">
+                    <span class="section-tag">// sobre mim</span>
+                    <h2 class="section-title">Construindo o back end<br><span class="gradient-text">que sustenta tudo</span></h2>
+                    <p>Estudante de desenvolvimento Java focado em construir soluções back end sólidas e bem arquitetadas. Acredito que um bom sistema começa por trás dos panos — com código limpo, APIs bem definidas e banco de dados eficiente.</p>
+                    <p>Atualmente aprofundando conhecimentos em Spring Boot, JPA/Hibernate e arquitetura de microsserviços, enquanto expando o horizonte para o front end com Angular.</p>
+                    <div class="sobre-tags">
+                        <span class="tag">Clean Code</span>
+                        <span class="tag">RESTful APIs</span>
+                        <span class="tag">Microsserviços</span>
+                        <span class="tag">JPA/Hibernate</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Git</span>
+                    </div>
+                </div>
+                <div class="sobre-card reveal">
+                    <div class="code-card">
+                        <div class="code-header">
+                            <div class="code-dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="code-filename">Developer.java</span>
+                        </div>
+                        <pre class="code-body"><code><span class="code-keyword">public class</span> <span class="code-class">Developer</span> {
+
+  <span class="code-keyword">private</span> String name = <span class="code-string">"Rodrigo Ramires"</span>;
+  <span class="code-keyword">private</span> String role = <span class="code-string">"Java Back End Dev"</span>;
+  <span class="code-keyword">private</span> String location = <span class="code-string">"Brasil"</span>;
+
+  <span class="code-keyword">private</span> List&lt;String&gt; stack = List.of(
+    <span class="code-string">"Java"</span>, <span class="code-string">"Spring Boot"</span>,
+    <span class="code-string">"PostgreSQL"</span>, <span class="code-string">"Docker"</span>,
+    <span class="code-string">"Git"</span>, <span class="code-string">"Angular (em breve)"</span>
+  );
+
+  <span class="code-keyword">public boolean</span> <span class="code-method">isAvailable</span>() {
+    <span class="code-keyword">return true</span>; <span class="code-comment">// sempre!</span>
+  }
+}</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="habilidades">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">// tecnologias</span>
+                <h2 class="section-title">Minhas <span class="gradient-text">Skills</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <div class="skill-icon skill-icon-java">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0 0-8.216 2.051-4.292 6.573M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.478 3.618-.478s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.891 3.776-.891M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639"/></svg>
+                    </div>
+                    <h3>Java</h3>
+                    <p>Linguagem principal. Orientação a objetos, coleções, streams, exceções e boas práticas de código limpo.</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon skill-icon-spring">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.8537 1.4158a10.4504 10.4504 0 0 1-1.284 2.2471A11.9666 11.9666 0 1 0 3.8518 20.7757l.4445.3951a11.9543 11.9543 0 0 0 19.6389-9.1956 11.8743 11.8743 0 0 0-2.0815-6.7594zM5.4077 20.0199a1.2824 1.2824 0 1 1-.0328-1.8135 1.2823 1.2823 0 0 1 .0328 1.8135z"/></svg>
+                    </div>
+                    <h3>Spring Boot</h3>
+                    <p>Injeção de dependência, Spring Security, Spring Data JPA, criação de APIs REST completas.</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="75"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon skill-icon-pg">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5557 13.5093c-.1788-.8958-.5703-1.6468-1.1785-2.2527-.6025-.6005-1.3746-.9955-2.2929-1.1826-.158-.0323-.323-.0584-.5019-.083 0 0 .3375-.0484.5019.083.1613.0323.3263.0572.5019.083m-5.9986 9.1055c.3688.2203.7603.3894 1.176.5025.4151.1125.8467.1682 1.2939.1682.458 0 .8883-.0541 1.2905-.1635.4028-.1101.7748-.2773 1.1125-.503.3376-.2264.6284-.5139.8744-.8626.245-.3499.4167-.761.5139-1.2359.0968-.4775.0917-.9892-.0147-1.5357-.1065-.5484-.3097-1.0548-.6098-1.5251-.2983-.4697-.6791-.8755-1.1413-1.2159-.4609-.3416-1.0032-.5817-1.6263-.7205-.624-.1388-1.2905-.165-2.0003-.0801-.7098.0849-1.3817.2835-2.0169.5972-.3532.1682-.6787.3678-.9751.5978m-4.8428-6.8453c.1125.3999.2736.7671.4827 1.0993.2085.3335.4622.6337.7609.9019.2987.2676.6437.4987 1.0362.693.3913.1924.8344.3411 1.33.4474.4945.1058 1.0361.1476 1.6257.1264.5857-.0218 1.2028-.1142 1.8507-.2793m0 0c.1124-.0298.2236-.0623.3335-.0981.4609-.1514.8795-.3474 1.2559-.5872m-2.5894-7.0491c-.5019-.0593-1.0024-.0536-1.5028.0147-.5019.0689-.9939.2004-1.4784.394-.4851.1937-.9377.4609-1.3588.8013-.4204.3404-.7857.7529-1.0962 1.2338-.3099.48-.5344 1.0375-.6756 1.6726-.1388.637-.1682 1.3334-.0895 2.0875.0791.754.2738 1.4716.5847 2.1553.3114.682.7177 1.283 1.2204 1.8037.5007.5195 1.0956.9329 1.7823 1.2399.6884.306 1.4545.477 2.2989.5127.8457.0364 1.7405-.0593 2.6832-.2871m-7.9178-7.6178c.1124-.4291.2902-.8285.5319-1.1966.2417-.3675.5496-.6773.9237-.9308.3735-.2541.8013-.4411 1.283-.5614.482-.1209.9955-.1552 1.5405-.1014.5444.0531 1.0725.2133 1.5846.4808.5115.2675.958.6424 1.3392 1.1232.3818.4808.6588 1.081.833 1.8025.1742.7228.217 1.5463.1282 2.4718-.0876.9249-.3195 1.7897-.6971 2.5938-.3776.8026-.8777 1.498-1.501 2.0868m0 0c-.6246.5882-1.3294 1.0037-2.1131 1.248-.7857.243-1.6137.2957-2.4849.1571-.8705-.1388-1.6584-.4638-2.3618-.9764-.7047-.5133-1.2887-1.2076-1.7506-2.083-.4619-.8761-.7378-1.8763-.8282-3.0031-.0895-1.1262.0349-2.2136.3723-3.2622.3374-1.0499.8619-1.9748 1.5734-2.7748.7116-.7993 1.5764-1.4132 2.5944-1.8419 1.018-.4281 2.1368-.6329 3.3569-.6148 1.2195.0175 2.3944.2697 3.5246.7554m0 0c1.1296.4851 2.1184 1.1765 2.9657 2.074.8473.8968 1.4636 1.9716 1.8483 3.2228.3841 1.2524.4493 2.5693.1956 3.9508m0 0c-.0818.4364-.2024.8538-.3618 1.2527"/></svg>
+                    </div>
+                    <h3>PostgreSQL</h3>
+                    <p>Modelagem relacional, queries otimizadas, índices, relacionamentos e migrations com Flyway/Liquibase.</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="70"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon skill-icon-git">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.546 10.93L13.067.452c-.604-.603-1.582-.603-2.188 0L8.708 2.627l2.76 2.76c.645-.215 1.379-.07 1.889.441.516.515.658 1.258.438 1.9l2.658 2.66c.645-.223 1.387-.078 1.9.435.721.72.721 1.884 0 2.604-.719.719-1.881.719-2.6 0-.539-.541-.674-1.337-.404-1.996L12.86 8.955v6.525c.176.086.342.203.488.348.713.721.713 1.883 0 2.6-.719.721-1.889.721-2.609 0-.719-.719-.719-1.879 0-2.598.182-.18.387-.316.605-.406V8.835c-.217-.091-.424-.222-.606-.404-.545-.545-.676-1.342-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477c.604.604 1.582.604 2.186 0l10.43-10.43c.605-.603.605-1.582 0-2.187"/></svg>
+                    </div>
+                    <h3>Git & GitHub</h3>
+                    <p>Controle de versão, branches, pull requests, gitflow e colaboração em projetos de equipe.</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="72"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon skill-icon-docker">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288z"/></svg>
+                    </div>
+                    <h3>Docker</h3>
+                    <p>Containerização de aplicações, docker-compose para ambientes de desenvolvimento e deploy.</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="55"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal skill-card-coming">
+                    <div class="skill-icon skill-icon-angular">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9.931 12.645h4.138l-2.07-4.908m0-7.737L.68 3.982l1.726 14.771L12 24l9.596-5.242L23.32 3.982 11.999.0zm7.064 18.31h-2.638l-1.422-3.503H8.996l-1.422 3.504h-2.64L12 2.65z"/></svg>
+                    </div>
+                    <h3>Angular <span class="coming-soon">em breve</span></h3>
+                    <p>Próximo passo: front end moderno com TypeScript para complementar o stack full stack.</p>
+                    <div class="skill-level">
+                        <div class="skill-bar" data-level="15"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="projetos">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">// portfólio</span>
+                <h2 class="section-title">Projetos <span class="gradient-text">em Destaque</span></h2>
+                <p class="section-desc">Alguns projetos que desenvolvi para praticar e demonstrar minhas habilidades.</p>
+            </div>
+            <div class="projects-grid">
+
+                <div class="project-card project-featured reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/ramiresrodrigodev" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">API REST — Sistema de Pedidos</h3>
+                    <p class="project-desc">API completa para gerenciamento de pedidos com autenticação JWT, controle de estoque, histórico de transações e relatórios em PDF. Arquitetura em camadas com tratamento de exceções centralizado.</p>
+                    <div class="project-stack">
+                        <span class="stack-tag">Java 17</span>
+                        <span class="stack-tag">Spring Boot</span>
+                        <span class="stack-tag">PostgreSQL</span>
+                        <span class="stack-tag">JWT</span>
+                        <span class="stack-tag">Docker</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/ramiresrodrigodev" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Auth Service — Spring Security</h3>
+                    <p class="project-desc">Microsserviço de autenticação e autorização com Spring Security 6, OAuth2, refresh tokens e controle de acesso por roles. Integração com banco de dados e cache Redis.</p>
+                    <div class="project-stack">
+                        <span class="stack-tag">Spring Security</span>
+                        <span class="stack-tag">OAuth2</span>
+                        <span class="stack-tag">Redis</span>
+                        <span class="stack-tag">JPA</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/ramiresrodrigodev" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="GitHub">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Dashboard Analytics API</h3>
+                    <p class="project-desc">API para agregação e análise de dados em tempo real. Endpoints com paginação, filtros dinâmicos e exportação de relatórios. Documentação completa com Swagger/OpenAPI.</p>
+                    <div class="project-stack">
+                        <span class="stack-tag">Spring Boot</span>
+                        <span class="stack-tag">PostgreSQL</span>
+                        <span class="stack-tag">Swagger</span>
+                        <span class="stack-tag">Flyway</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="contato">
+        <div class="container">
+            <div class="contato-wrapper">
+                <div class="contato-info reveal">
+                    <span class="section-tag">// contato</span>
+                    <h2 class="section-title">Vamos <span class="gradient-text">conversar?</span></h2>
+                    <p>Estou aberto a oportunidades, freelas e colaborações. Me manda uma mensagem!</p>
+                    <div class="contact-channels">
+                        <a href="mailto:ramiresrodrigodev@gmail.com" class="channel">
+                            <div class="channel-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <span>ramiresrodrigodev@gmail.com</span>
+                        </a>
+                        <a href="https://github.com/ramiresrodrigodev" target="_blank" rel="noopener noreferrer" class="channel">
+                            <div class="channel-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </div>
+                            <span>github.com/ramiresrodrigodev</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contato-form reveal">
+                    <form id="contactForm" novalidate>
+                        <div class="form-group">
+                            <input type="text" id="contactName" placeholder=" " required>
+                            <label for="contactName">Seu nome</label>
+                            <span class="form-error">Por favor, informe seu nome.</span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="contactEmail" placeholder=" " required>
+                            <label for="contactEmail">Seu e-mail</label>
+                            <span class="form-error">Digite um e-mail válido.</span>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="contactMessage" rows="5" placeholder=" " required></textarea>
+                            <label for="contactMessage">Sua mensagem</label>
+                            <span class="form-error">A mensagem não pode ficar vazia.</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Enviar Mensagem
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#inicio" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>RR<span class="logo-bracket">/&gt;</span>
+                </a>
+                <p class="footer-copy">Feito com muito cafe e Java &copy; 2026 Rodrigo Ramires</p>
+                <a href="https://github.com/ramiresrodrigodev" target="_blank" rel="noopener noreferrer" class="footer-github">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+        Mensagem enviada! Obrigado pelo contato.
+    </div>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
